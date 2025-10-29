@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' https: data: blob:; script-src 'self' https: 'unsafe-inline' 'unsafe-eval'; style-src 'self' https: 'unsafe-inline'; connect-src * data: blob:;">
   <title>Bio Drip Project Kanban</title>
   <!-- Tailwind CDN (for quick personal deployment) -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -18,7 +19,7 @@
   </style>
 </head>
 <body>
-  <div id="root"></div>
+  <div id="root">Loading…</div>
 
   <script type="text/babel">
     const { useEffect, useMemo, useRef, useState } = React;
